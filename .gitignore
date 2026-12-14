@@ -1,0 +1,16 @@
+# Generated builds, test evidence and local captures
+/build/
+/验证/
+/应用/截图/
+/截图/
+/发布/
+*.png
+*.avi
+*.log
+*.tmp
+*.pdb
+.vs/
+obj/
+bin/
+.env
+.env.*
